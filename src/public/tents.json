@@ -1,0 +1,16 @@
+[
+  {
+    "Id": "t1",
+    "Name": "Aurora Summit 2",
+    "Brand": "Sleep Outside",
+    "Price": 199.99,
+    "Image": "images/tent1.jpg"
+  },
+  {
+    "Id": "t2",
+    "Name": "Pioneer Ridge 3",
+    "Brand": "Sleep Outside",
+    "Price": 249.99,
+    "Image": "images/tent2.jpg"
+  }
+]
